@@ -1,0 +1,6 @@
+{
+  "name": "Flash Search",
+  "description": "Agente de pesquisa inteligente em português com Chain-of-Thought, loop ReAct, Google Search grounding e guardrails de segurança.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

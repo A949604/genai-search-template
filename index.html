@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Flash Search</title>
+    <meta
+      name="description"
+      content="Agente de pesquisa inteligente em português com Chain-of-Thought, loop ReAct, Google Search Grounding e Guardrails de segurança."
+    />
+    <meta property="og:title" content="Flash Search" />
+    <meta
+      property="og:description"
+      content="Agente de pesquisa inteligente em português com Chain-of-Thought, loop ReAct, Google Search Grounding e Guardrails de segurança."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          localStorage.removeItem('nexo_pesquisa_theme');
+          var saved = localStorage.getItem('nexo_pesquisa_theme_v2');
+          if (saved === 'dark') {
+            document.documentElement.classList.add('dark');
+          } else {
+            document.documentElement.classList.remove('dark');
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body class="bg-white text-zinc-900 dark:bg-[#0f0f13] dark:text-zinc-100 antialiased selection:bg-[#b388f7]/30 selection:text-zinc-950 dark:selection:text-white">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
